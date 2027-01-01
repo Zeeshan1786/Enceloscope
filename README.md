@@ -2,7 +2,7 @@
 
 ## Project title
 
-**Design and Development of an Interactive AI Based Multichannel EEG Research Platform Using Conformer Models for Seizure Detection, Sleep Stage Classification, EEG Abnormality Assessment, and Channel Selection Experiments**
+**AI Based Multichannel EEG Research Platform Using Conformer Models for Seizure Detection, Sleep Stage Classification, EEG Abnormality Assessment, and Channel Selection Experiments**
 
 ## Overview
 
